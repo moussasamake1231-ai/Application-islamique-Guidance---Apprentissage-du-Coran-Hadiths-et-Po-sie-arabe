@@ -1,0 +1,6 @@
+{
+  "appId": "com.guidance.islamicapp",
+  "appName": "Guidance",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
