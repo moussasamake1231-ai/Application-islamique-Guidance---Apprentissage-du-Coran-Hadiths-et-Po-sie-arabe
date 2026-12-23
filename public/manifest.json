@@ -1,0 +1,16 @@
+{
+  "name": "𝐆𝐮𝐢𝒹𝒶𝓃𝒸𝐞🌿",
+  "short_name": "Guidance",
+  "description": "Application islamique complète : Coran 114 sourates, alphabet arabe Nourania, Hadiths authentiques, poésie arabe par IA et outils du quotidien.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#031711",
+  "theme_color": "#06241a",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
