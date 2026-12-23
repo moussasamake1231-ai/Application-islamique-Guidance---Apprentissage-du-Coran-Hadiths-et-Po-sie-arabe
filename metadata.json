@@ -1,0 +1,6 @@
+{
+  "name": "𝐆𝐮𝐢𝒹𝒶𝓃𝒸𝐞🌿",
+  "description": "Application islamique complète : Coran 114 sourates, alphabet arabe Nourania, Hadiths authentiques, poésie arabe par IA et outils du quotidien.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
