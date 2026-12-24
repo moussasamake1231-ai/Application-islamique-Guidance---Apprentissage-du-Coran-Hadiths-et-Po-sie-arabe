@@ -1,4 +1,4 @@
-name: Build Android APK
+name: Build Android APK & Web iOS
 
 on:
   push:
@@ -8,6 +8,8 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout Repository
@@ -22,7 +24,13 @@ jobs:
         run: npm install --legacy-peer-deps
 
       - name: Build Web App
-        run: npm run build
+        run: npm run build -- --base=./
+
+      - name: Publier le lien Web pour iPhone et Android
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
 
       - name: Set up JDK 21
         uses: actions/setup-java@v4
